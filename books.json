@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "version": 1,
+        "date": "2026-03-03",
+        "author": "Aldous Huxley",
+        "title": "Point Counter Point",
+        "cover": "covers/sample-cover-1.webp",
+        "file": "books/aldous-huxley_point-counter-point.pdf"
+    },
+    {
+        "id": 2,
+        "version": 1,
+        "date": "2026-03-18",
+        "author": "Arnold Bennett",
+        "title": "The Old Wives' Tale",
+        "cover": "covers/sample-cover-2.webp",
+        "file": "books/arnold-bennett_the-old-wives-tale.pdf"
+    },
+    {
+        "id": 3,
+        "version": 1,
+        "date": "2026-04-02",
+        "author": "Booth Tarkington",
+        "title": "The Magnificent Ambersons",
+        "cover": "covers/sample-cover-3.webp",
+        "file": "books/booth-tarkington_the-magnificent-ambersons.pdf"
+    },
+    {
+        "id": 4,
+        "version": 1,
+        "date": "2026-04-21",
+        "author": "Dashiell Hammett",
+        "title": "The Maltese Falcon",
+        "cover": "covers/sample-cover-4.webp",
+        "file": "books/dashiell-hammett_the-maltese-falcon.pdf"
+    },
+    {
+        "id": 5,
+        "version": 1,
+        "date": "2026-05-05",
+        "author": "D. H. Lawrence",
+        "title": "Sons and Lovers",
+        "cover": "covers/sample-cover-5.webp",
+        "file": "books/d-h-lawrence_sons-and-lovers.pdf"
+    },
+    {
+        "id": 6,
+        "version": 1,
+        "date": "2026-05-19",
+        "author": "D. H. Lawrence",
+        "title": "The Rainbow",
+        "cover": "covers/sample-cover-6.webp",
+        "file": "books/d-h-lawrence_the-rainbow.pdf"
+    },
+    {
+        "id": 7,
+        "version": 1,
+        "date": "2026-06-07",
+        "author": "D. H. Lawrence",
+        "title": "Women in Love",
+        "cover": "covers/sample-cover-7.webp",
+        "file": "books/d-h-lawrence_women-in-love.pdf"
+    },
+    {
+        "id": 8,
+        "version": 1,
+        "date": "2026-06-24",
+        "author": "Edith Wharton",
+        "title": "The Age of Innocence",
+        "cover": "covers/sample-cover-8.webp",
+        "file": "books/edith-wharton_the-age-of-innocence.pdf"
+    },
+    {
+        "id": 9,
+        "version": 1,
+        "date": "2026-07-12",
+        "author": "Edith Wharton",
+        "title": "The House of Mirth",
+        "cover": "covers/sample-cover-9.webp",
+        "file": "books/edith-wharton_the-house-of-mirth.pdf"
+    },
+    {
+        "id": 10,
+        "version": 1,
+        "date": "2026-08-01",
+        "author": "E. M. Forster",
+        "title": "A Passage to India",
+        "cover": "covers/sample-cover-10.webp",
+        "file": "books/e-m-forster_a-passage-to-india.pdf"
+    }
+]
