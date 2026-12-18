@@ -3,90 +3,90 @@
         "id": 1,
         "version": 1,
         "date": "2026-03-03",
-        "author": "Aldous Huxley",
-        "title": "Point Counter Point",
+        "author": "Arnold Bennett",
+        "title": "The Old Wives' Tale",
         "cover": "covers/sample-cover-1.webp",
-        "file": "books/aldous-huxley_point-counter-point.pdf"
+        "file": "books/arnold-bennett_the-old-wives-tale.pdf"
     },
     {
         "id": 2,
         "version": 1,
         "date": "2026-03-18",
-        "author": "Arnold Bennett",
-        "title": "The Old Wives' Tale",
+        "author": "Booth Tarkington",
+        "title": "The Magnificent Ambersons",
         "cover": "covers/sample-cover-2.webp",
-        "file": "books/arnold-bennett_the-old-wives-tale.pdf"
+        "file": "books/booth-tarkington_the-magnificent-ambersons.pdf"
     },
     {
         "id": 3,
         "version": 1,
         "date": "2026-04-02",
-        "author": "Booth Tarkington",
-        "title": "The Magnificent Ambersons",
+        "author": "E. M. Forster",
+        "title": "A Room with a View",
         "cover": "covers/sample-cover-3.webp",
-        "file": "books/booth-tarkington_the-magnificent-ambersons.pdf"
+        "file": "books/e-m-forster_a-room-with-a-view.pdf"
     },
     {
         "id": 4,
         "version": 1,
         "date": "2026-04-21",
-        "author": "Dashiell Hammett",
-        "title": "The Maltese Falcon",
+        "author": "Edith Wharton",
+        "title": "The House of Mirth",
         "cover": "covers/sample-cover-4.webp",
-        "file": "books/dashiell-hammett_the-maltese-falcon.pdf"
+        "file": "books/edith-wharton_the-house-of-mirth.pdf"
     },
     {
         "id": 5,
         "version": 1,
         "date": "2026-05-05",
-        "author": "D. H. Lawrence",
-        "title": "Sons and Lovers",
+        "author": "Ernest Hemingway",
+        "title": "A Farewell to Arms",
         "cover": "covers/sample-cover-5.webp",
-        "file": "books/d-h-lawrence_sons-and-lovers.pdf"
+        "file": "books/ernest-hemingway_a-farewell-to-arms.pdf"
     },
     {
         "id": 6,
         "version": 1,
         "date": "2026-05-19",
-        "author": "D. H. Lawrence",
-        "title": "The Rainbow",
+        "author": "Jack London",
+        "title": "The Call of the Wild",
         "cover": "covers/sample-cover-6.webp",
-        "file": "books/d-h-lawrence_the-rainbow.pdf"
+        "file": "books/jack-london_the-call-of-the-wild.pdf"
     },
     {
         "id": 7,
         "version": 1,
         "date": "2026-06-07",
-        "author": "D. H. Lawrence",
-        "title": "Women in Love",
+        "author": "Joseph Conrad",
+        "title": "Lord Jim",
         "cover": "covers/sample-cover-7.webp",
-        "file": "books/d-h-lawrence_women-in-love.pdf"
+        "file": "books/joseph-conrad_lord-jim.pdf"
     },
     {
         "id": 8,
         "version": 1,
         "date": "2026-06-24",
-        "author": "Edith Wharton",
-        "title": "The Age of Innocence",
+        "author": "Richard Hughes",
+        "title": "A High Wind in Jamaica",
         "cover": "covers/sample-cover-8.webp",
-        "file": "books/edith-wharton_the-age-of-innocence.pdf"
+        "file": "books/richard-hughes_a-high-wind-in-jamaica.pdf"
     },
     {
         "id": 9,
         "version": 1,
         "date": "2026-07-12",
-        "author": "Edith Wharton",
-        "title": "The House of Mirth",
+        "author": "Rudyard Kipling",
+        "title": "Kim",
         "cover": "covers/sample-cover-9.webp",
-        "file": "books/edith-wharton_the-house-of-mirth.pdf"
+        "file": "books/rudyard-kipling_kim.pdf"
     },
     {
         "id": 10,
         "version": 1,
         "date": "2026-08-01",
-        "author": "E. M. Forster",
-        "title": "A Passage to India",
+        "author": "Sinclair Lewis",
+        "title": "Main Street",
         "cover": "covers/sample-cover-10.webp",
-        "file": "books/e-m-forster_a-passage-to-india.pdf"
+        "file": "books/sinclair-lewis_main-street.pdf"
     }
 ]
